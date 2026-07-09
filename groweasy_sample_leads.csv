@@ -1,0 +1,4 @@
+Lead Creation Date,Client Name,Primary Mail,Prefix,Contact No,Company Name,City,Lead Status,Source,Remarks
+2026-05-13 14:20:48,John Doe,john.doe@example.com,+91,9876543210,GrowEasy,Mumbai,GOOD_LEAD_FOLLOW_UP,leads_on_demand,Wants a demo call next week
+2026-05-13 14:25:30,Sarah Johnson,sarah.johnson@example.com,,+919876543211,Tech Solutions,,DID_NOT_CONNECT,meridian_tower,Called multiple times no answer
+,Invalid Row Lacks Contacts,no-phone-or-email-here,,,,,,,

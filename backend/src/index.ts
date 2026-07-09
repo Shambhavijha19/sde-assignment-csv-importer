@@ -23,6 +23,14 @@ const upload = multer({
 });
 
 // Routes
+app.get('/', (req, res) => {
+  res.json({
+    message: 'Welcome to the GrowEasy CSV Importer API Server!',
+    documentation: 'https://github.com/Shambhavijha19/sde-assignment-csv-importer',
+    health: '/api/health'
+  });
+});
+
 app.post('/api/import', upload.single('file'), importCSVHandler);
 
 // Health check endpoint
